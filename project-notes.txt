@@ -3,3 +3,4 @@
 3. CI/CD pipeline planning required.
 4. Feature modules pending.
 5. Testing workflow to be finalized.
+Note from feature branch: Implement login module
